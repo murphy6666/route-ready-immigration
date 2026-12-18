@@ -10,6 +10,24 @@
       "ok": true,
       "items": [
         {
+          "title": "Guidance: Registering under special circumstances: caseworker guidance",
+          "summary": "Immigration staff guidance on when to grant an application to register as a British citizen under special circumstances.",
+          "url": "https://www.gov.uk/government/publications/registration-as-a-british-citizen-in-special-circumstances",
+          "published_at": "2026-12-18T14:12:28Z"
+        },
+        {
+          "title": "Guidance: Exemptions for visa applications: caseworker guidance",
+          "summary": "Immigration staff guidance on how to handle exemptions for visa applications made outside the UK.",
+          "url": "https://www.gov.uk/government/publications/exempt-exm",
+          "published_at": "2026-12-18T10:48:38Z"
+        },
+        {
+          "title": "Guidance: EU Settlement Scheme: caseworker guidance",
+          "summary": "Immigration staff guidance on applications under the EU Settlement Scheme.",
+          "url": "https://www.gov.uk/government/publications/eu-settlement-scheme-caseworker-guidance",
+          "published_at": "2026-12-18T10:38:58Z"
+        },
+        {
           "title": "Guidance: Register of licensed sponsors: workers",
           "summary": "List of organisations licensed to sponsor workers on the Worker and Temporary Worker immigration routes.",
           "url": "https://www.gov.uk/government/publications/register-of-licensed-sponsors-workers",
@@ -80,18 +98,6 @@
           "summary": "How to apply for citizenship by naturalisation if you are living in the UK.",
           "url": "https://www.gov.uk/government/publications/form-an-guidance",
           "published_at": "2026-12-14T15:53:05Z"
-        },
-        {
-          "title": "Guidance: Global Talent: caseworker guidance",
-          "summary": "Immigration staff guidance on the Global Talent visa category.",
-          "url": "https://www.gov.uk/government/publications/global-talent-appendix-w-workers",
-          "published_at": "2026-12-14T15:28:51Z"
-        },
-        {
-          "title": "Guidance: Bangladesh: country policy and information notes",
-          "summary": "Guidance used by UK Visas and Immigration to make decisions in asylum and human rights applications.",
-          "url": "https://www.gov.uk/government/publications/bangladesh-country-policy-and-information-notes",
-          "published_at": "2026-12-14T11:18:32Z"
         }
       ]
     },
@@ -103,6 +109,24 @@
       "source_url": "https://www.gov.uk/government/organisations/home-office",
       "ok": true,
       "items": [
+        {
+          "title": "Guidance: Registering under special circumstances: caseworker guidance",
+          "summary": "Immigration staff guidance on when to grant an application to register as a British citizen under special circumstances.",
+          "url": "https://www.gov.uk/government/publications/registration-as-a-british-citizen-in-special-circumstances",
+          "published_at": "2026-12-18T14:12:28Z"
+        },
+        {
+          "title": "Border Force seizes endangered species in wildlife crime crackdown",
+          "summary": "Hundreds of endangered animals, plants and illegal wildlife products in the UK seized in a month-long global crackdown.",
+          "url": "https://www.gov.uk/government/news/border-force-seizes-endangered-species-in-wildlife-crime-crackdown",
+          "published_at": "2026-12-18T13:02:00Z"
+        },
+        {
+          "title": "Guidance: EU Settlement Scheme: caseworker guidance",
+          "summary": "Immigration staff guidance on applications under the EU Settlement Scheme.",
+          "url": "https://www.gov.uk/government/publications/eu-settlement-scheme-caseworker-guidance",
+          "published_at": "2026-12-18T10:38:58Z"
+        },
         {
           "title": "Regional and local authority data on immigration groups",
           "summary": "Local authority data for individuals on the Homes for Ukraine scheme, those under the Afghan resettlement Programme, and asylum seekers receiving support.",
@@ -137,6 +161,12 @@
       "source_url": "https://www.canada.ca/en/immigration-refugees-citizenship/news/rss.html",
       "ok": true,
       "items": [
+        {
+          "title": "Statement on International Migrants Day",
+          "summary": "“Here in Canada and around the world, migration shapes lives, families and communities in countless ways. For many people, leaving home isn’t a choice they make freely, but an imperative arising from conflict, persecution or crisis. For others, immigrating to another country offers a chance to reunite with loved ones, pursue new opportunities or build a better future. Whatever the motivation for their journey, migran",
+          "url": "https://www.canada.ca/en/immigration-refugees-citizenship/news/2026/12/statement-on-international-migrants-day.html",
+          "published_at": "2026-12-18T16:04:00Z"
+        },
         {
           "title": "Building a stronger Canada through a well-managed, predictable immigration system",
           "summary": "An immigration system that is well-managed, efficient and focused on our economic needs is key to building Canada strong. Every year, Canada tables an immigration levels plan outlining the targets for temporary and permanent resident admissions for the next three years. Last year and through Budget 2025, we committed to taking back control over the immigration system and putting Canada on a trajectory to bring immigr",
@@ -220,15 +250,9 @@
           "summary": "Canada is making Francophone immigration a force that unites communities and recognizes the contribution of Francophone and bilingual newcomers to the growth of the Francophonie. With this in mind, to promote the demographic and economic development of communities in the Northwest Territories, the governments of Canada and the Northwest Territories are working together to ensure the retention of qualified Francophone",
           "url": "https://www.canada.ca/en/immigration-refugees-citizenship/news/2026/07/canada-and-the-northwest-territories-join-forces-to-support-the-growth-of-francophone-communities.html",
           "published_at": "2026-07-08T14:00:00Z"
-        },
-        {
-          "title": "Peter Fragiskatos, MP, highlights launch of National Food Security Strategy",
-          "summary": "The Government of Canada is focused on building a stronger economy and making life more affordable for Canadians. Today, Peter Fragiskatos, Parliamentary Secretary to the Minister of Immigration, Refugees and Citizenship, on behalf of the Honourable Heath MacDonald, Minister of Agriculture and Agri-Food, highlighted the launch of the National Food Security Strategy.",
-          "url": "https://www.canada.ca/en/immigration-refugees-citizenship/news/2026/07/peter-fragiskatos-mp-highlights-launch-of-national-food-security-strategy.html",
-          "published_at": "2026-07-06T17:43:00Z"
         }
       ]
     }
   ],
-  "updated_at": "2026-12-18T09:16:56Z"
+  "updated_at": "2026-12-18T17:41:21Z"
 }
