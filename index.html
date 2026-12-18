@@ -169,7 +169,7 @@
     const button=byId('refresh-feeds');button.disabled=true;button.textContent='Loading…';
     byId('feed-status').textContent='Loading the latest official-feed snapshot…';
     const relativeUrl=new URL('data/immigration-updates.json',document.baseURI).href;
-    const urls=[relativeUrl,'https://raw.githubusercontent.com/murphy6666/route-ready-immigration/main/data/immigration-updates.json'];
+    const urls=['https://raw.githubusercontent.com/murphy6666/route-ready-immigration/main/data/immigration-updates.json',relativeUrl];
     let lastError='';
     try{
       for(const base of urls){

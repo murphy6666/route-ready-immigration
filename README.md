@@ -25,7 +25,7 @@ There is no build step or package dependency. The app is a standalone HTML page 
 
 3. Open [http://localhost:8000](http://localhost:8000).
 
-You can also open `index.html` directly in a browser. For feed data, the page first tries the local `data/` file and then the public GitHub snapshot.
+You can also open `index.html` directly in a browser. For feed data, the page first loads the public GitHub snapshot, then falls back to the local `data/` file if needed.
 
 ## How to use it
 
@@ -50,7 +50,7 @@ You can also open `index.html` directly in a browser. For feed data, the page fi
 
 The update panel reads `data/immigration-updates.json`. A GitHub Actions workflow fetches official Atom/RSS feeds from UK Visas and Immigration, the UK Home Office, and Immigration, Refugees and Citizenship Canada every six hours. It commits the snapshot only when feed items or source availability change; you can also run it manually from the repository’s **Actions** tab.
 
-The page loads the snapshot from the site’s `data/` folder, with a raw GitHub fallback for local previews. Keep the JSON file available alongside `index.html` when hosting the app. Ongoing automatic refresh depends on GitHub Actions being enabled and allowed to write to the repository’s default branch.
+The page loads the snapshot from the public GitHub raw URL first so new snapshots appear even when a static-site copy is cached; it falls back to the site’s `data/` folder. Keep the JSON file available alongside `index.html` when hosting the app. Ongoing automatic refresh depends on GitHub Actions being enabled and allowed to write to the repository’s default branch.
 
 These are official publication feeds, not a comprehensive country-by-country database of visa or transit requirements. The checklist remains a set of prompts; it does not determine visa eligibility or look up rules for a specific passport and route. Confirm current requirements with the relevant government authority and operating airline.
 
