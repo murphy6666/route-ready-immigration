@@ -1,0 +1,37 @@
+name: Refresh official immigration updates
+
+on:
+  schedule:
+    - cron: "17 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: refresh-immigration-updates
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out the repository
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+
+      - name: Refresh official feed snapshot
+        run: python3 .github/scripts/refresh-immigration-updates.py
+
+      - name: Commit changed feed snapshot
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/immigration-updates.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Refresh official immigration updates"
+            git push
+          else
+            echo "No feed changes to commit."
+          fi

@@ -8,12 +8,13 @@
 - Captures transit airports, number of connections, baggage arrangements, connection time and possible self-transfers.
 - Highlights checks for destination entry permission, every transit stop and airline document requirements.
 - Adds an optional ECOWAS mobility check for routes where it is relevant.
-- Shows a dated collection of immigration developments with links to official sources.
+- Shares a completed route checklist through WhatsApp.
+- Displays official immigration publications from connected feeds.
 - Adapts to mobile and desktop screens.
 
 ## Run locally
 
-There is no build step, package manager or external dependency. The prototype is a standalone HTML file with its CSS and JavaScript included.
+There is no build step or package dependency. The app is a standalone HTML page with its CSS and JavaScript included; the feed snapshot is a separate JSON file.
 
 1. Clone the repository and open it in a terminal.
 2. Start a local static server:
@@ -24,26 +25,36 @@ There is no build step, package manager or external dependency. The prototype is
 
 3. Open [http://localhost:8000](http://localhost:8000).
 
-You can also open `index.html` directly in a browser.
+You can also open `index.html` directly in a browser. For feed data, the page first tries the local `data/` file and then the public GitHub snapshot.
 
 ## How to use it
 
 1. Enter the traveller’s passport nationality, departure city, destination and (if known) travel date and airline.
 2. Add connection, transit and baggage details.
 3. Build the checklist, then verify each item with the relevant destination or transit authority and operating airline.
+4. Select **Share via WhatsApp** to send the route details and checklist prompts.
 
 ## Project structure
 
 ```text
 .
-└── index.html    # Complete static prototype: markup, styles, script and update cards
+├── index.html    # Standalone app, styles, checklist builder and feed display
+├── data/
+│   └── immigration-updates.json  # Cached posts from official feeds
+└── .github/
+    ├── scripts/refresh-immigration-updates.py
+    └── workflows/refresh-immigration-updates.yml
 ```
 
 ## Updates and maintenance
 
-The immigration update cards are curated content embedded in `index.html`; they are **not fetched from a live feed**. Before publishing or relying on them, review each linked official source and update the article dates and the page’s “checked” date. The checklist itself is a set of prompts and does not look up visa requirements for a specific passport and route.
+The update panel reads `data/immigration-updates.json`. A GitHub Actions workflow fetches official Atom/RSS feeds from UK Visas and Immigration, the UK Home Office, and Immigration, Refugees and Citizenship Canada every six hours. It commits the snapshot only when feed items or source availability change; you can also run it manually from the repository’s **Actions** tab.
 
-The page currently uses browser-side JavaScript only. It does not include an account system, backend, or external API integration; the entered trip details are used to build the checklist in the current page and are not saved by the prototype.
+The page loads the snapshot from the site’s `data/` folder, with a raw GitHub fallback for local previews. Keep the JSON file available alongside `index.html` when hosting the app. Ongoing automatic refresh depends on GitHub Actions being enabled and allowed to write to the repository’s default branch.
+
+These are official publication feeds, not a comprehensive country-by-country database of visa or transit requirements. The checklist remains a set of prompts; it does not determine visa eligibility or look up rules for a specific passport and route. Confirm current requirements with the relevant government authority and operating airline.
+
+The page uses browser-side JavaScript and a scheduled feed snapshot. It does not include a user account or store trip details; route entries are used in the current page to build the checklist.
 
 ## Important limitations
 
@@ -51,4 +62,4 @@ Immigration rules can change and depend on nationality, destination, purpose, tr
 
 ## Hosting
 
-`index.html` is at the repository root and can be served by a static web host. GitHub Pages may also be configured in the repository’s **Settings → Pages**, subject to the repository and account’s availability settings.
+`index.html` is at the repository root and can be served by a static web host. Include the `data/` directory alongside it. GitHub Pages may also be configured in the repository’s **Settings → Pages**, subject to the repository and account’s availability settings.
