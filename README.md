@@ -1,6 +1,6 @@
 # RouteReady
 
-**A Nigeria-to-anywhere travel-planning checklist prototype.** RouteReady helps travellers think through the entry, transit, baggage and connection details to verify before a trip. It is a planning aid—not a visa decision or a live database of immigration rules.
+**A Nigeria-to-anywhere travel-planning checklist prototype.** RouteReady helps travellers think through the entry, transit, baggage and connection details to verify before a trip. It is a planning aid, not a visa decision or a live database of immigration rules.
 
 ## What it does
 
