@@ -10,6 +10,18 @@
       "ok": true,
       "items": [
         {
+          "title": "Guidance: Register of licensed sponsors: workers",
+          "summary": "List of organisations licensed to sponsor workers on the Worker and Temporary Worker immigration routes.",
+          "url": "https://www.gov.uk/government/publications/register-of-licensed-sponsors-workers",
+          "published_at": "2026-12-21T09:51:30Z"
+        },
+        {
+          "title": "Guidance: Register of licensed sponsors: students",
+          "summary": "List of institutions licensed to sponsor migrant students under the Student and Child Student routes.",
+          "url": "https://www.gov.uk/government/publications/register-of-licensed-sponsors-students",
+          "published_at": "2026-12-21T09:51:13Z"
+        },
+        {
           "title": "Form: Application to register as British overseas territories citizen",
           "summary": "Form to register as a British overseas territories citizen after giving up (renouncing) citizenship: form RS2.",
           "url": "https://www.gov.uk/government/publications/application-to-register-as-british-overseas-territories-citizen",
@@ -38,18 +50,6 @@
           "summary": "Immigration staff guidance on applications under the EU Settlement Scheme.",
           "url": "https://www.gov.uk/government/publications/eu-settlement-scheme-caseworker-guidance",
           "published_at": "2026-12-18T10:38:58Z"
-        },
-        {
-          "title": "Guidance: Register of licensed sponsors: workers",
-          "summary": "List of organisations licensed to sponsor workers on the Worker and Temporary Worker immigration routes.",
-          "url": "https://www.gov.uk/government/publications/register-of-licensed-sponsors-workers",
-          "published_at": "2026-12-18T09:12:24Z"
-        },
-        {
-          "title": "Guidance: Register of licensed sponsors: students",
-          "summary": "List of institutions licensed to sponsor migrant students under the Student and Child Student routes.",
-          "url": "https://www.gov.uk/government/publications/register-of-licensed-sponsors-students",
-          "published_at": "2026-12-18T09:10:52Z"
         },
         {
           "title": "Guidance: Immigration status and enforcement action: caseworker guidance",
@@ -92,6 +92,18 @@
       "ok": true,
       "items": [
         {
+          "title": "Guidance: Asylum mental health: workstreams, tools and case studies",
+          "summary": "Workstreams, resources and case studies developed or endorsed by the Home Office Asylum Health Team.",
+          "url": "https://www.gov.uk/government/publications/asylum-mental-health-workstreams-tools-and-case-studies",
+          "published_at": "2026-12-21T12:39:47Z"
+        },
+        {
+          "title": "Fake toys, no joy: Border Force warns families before Christmas",
+          "summary": "Over 25,000 fake squishies seized as criminals cash in on this year’s must-have toys.",
+          "url": "https://www.gov.uk/government/news/fake-toys-no-joy-border-force-warns-families-before-christmas",
+          "published_at": "2026-12-21T10:30:02Z"
+        },
+        {
           "title": "Guidance: Registering under special circumstances: caseworker guidance",
           "summary": "Immigration staff guidance on when to grant an application to register as a British citizen under special circumstances.",
           "url": "https://www.gov.uk/government/publications/registration-as-a-british-citizen-in-special-circumstances",
@@ -114,24 +126,6 @@
           "summary": "Local authority data for individuals on the Homes for Ukraine scheme, those under the Afghan resettlement Programme, and asylum seekers receiving support.",
           "url": "https://www.gov.uk/government/statistical-data-sets/immigration-system-statistics-regional-and-local-authority-data",
           "published_at": "2026-12-17T16:32:01Z"
-        },
-        {
-          "title": "Guidance: Temporary permission to stay for victims of human trafficking and slavery: caseworker guidance",
-          "summary": "Immigration staff guidance on granting temporary permission to stay to victims of human trafficking and slavery.",
-          "url": "https://www.gov.uk/government/publications/temporary-permission-to-stay-for-victims-of-human-trafficking-and-slavery-caseworker-guidance",
-          "published_at": "2026-12-17T15:59:42Z"
-        },
-        {
-          "title": "Form: Application for registration as a British citizen (form ARD)",
-          "summary": "Apply to become a British citizen if you missed out on citizenship because of something that was not your fault.",
-          "url": "https://www.gov.uk/government/publications/application-for-registration-as-a-british-citizen-form-ard",
-          "published_at": "2026-12-17T11:08:35Z"
-        },
-        {
-          "title": "Guidance: How to apply for British citizenship as a person of Chagossian descent",
-          "summary": "Registration as a British Overseas Territories citizen and British citizen: Chagossian descendant.",
-          "url": "https://www.gov.uk/government/publications/form-biot-guidance",
-          "published_at": "2026-12-17T09:53:08Z"
         }
       ]
     },
@@ -236,5 +230,5 @@
       ]
     }
   ],
-  "updated_at": "2026-12-21T05:29:05Z"
+  "updated_at": "2026-12-21T15:02:07Z"
 }
