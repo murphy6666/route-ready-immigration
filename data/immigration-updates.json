@@ -10,6 +10,18 @@
       "ok": true,
       "items": [
         {
+          "title": "Form: Application to register as British overseas territories citizen",
+          "summary": "Form to register as a British overseas territories citizen after giving up (renouncing) citizenship: form RS2.",
+          "url": "https://www.gov.uk/government/publications/application-to-register-as-british-overseas-territories-citizen",
+          "published_at": "2026-12-21T00:01:01Z"
+        },
+        {
+          "title": "Form: Register as a British citizen (form RS1)",
+          "summary": "Apply to become a British citizen again after giving up (renouncing) citizenship.",
+          "url": "https://www.gov.uk/government/publications/register-as-a-british-citizen-form-rs1",
+          "published_at": "2026-12-21T00:01:01Z"
+        },
+        {
           "title": "Guidance: Registering under special circumstances: caseworker guidance",
           "summary": "Immigration staff guidance on when to grant an application to register as a British citizen under special circumstances.",
           "url": "https://www.gov.uk/government/publications/registration-as-a-british-citizen-in-special-circumstances",
@@ -68,36 +80,6 @@
           "summary": "Guidance to register for British citizenship if you are a stateless person.",
           "url": "https://www.gov.uk/government/publications/form-s-guidance",
           "published_at": "2026-12-17T10:04:19Z"
-        },
-        {
-          "title": "Guidance: Form RS1: guidance",
-          "summary": "How to apply to become a British citizen again after giving up (renouncing) citizenship.",
-          "url": "https://www.gov.uk/government/publications/form-rs1-guidance",
-          "published_at": "2026-12-17T09:40:06Z"
-        },
-        {
-          "title": "Guidance: Family life and exceptional circumstances: caseworker guidance",
-          "summary": "Immigration staff guidance on considering claims based on family life (as a partner or parent) or exceptional circumstances.",
-          "url": "https://www.gov.uk/government/publications/family-life-as-a-partner-or-parent-private-life-and-exceptional-circumstance",
-          "published_at": "2026-12-16T11:45:34Z"
-        },
-        {
-          "title": "Guidance: Form B(OS): guidance",
-          "summary": "Guidance to register as a British citizen if you have certain other types of British nationality.",
-          "url": "https://www.gov.uk/government/publications/form-bos-guidance",
-          "published_at": "2026-12-15T16:26:06Z"
-        },
-        {
-          "title": "Guidance: Common travel area (immigration staff guidance)",
-          "summary": "Immigration staff guidance on the common travel area (CTA).",
-          "url": "https://www.gov.uk/government/publications/common-travel-area",
-          "published_at": "2026-12-15T10:47:55Z"
-        },
-        {
-          "title": "Guidance: Form AN: guidance",
-          "summary": "How to apply for citizenship by naturalisation if you are living in the UK.",
-          "url": "https://www.gov.uk/government/publications/form-an-guidance",
-          "published_at": "2026-12-14T15:53:05Z"
         }
       ]
     },
@@ -254,5 +236,5 @@
       ]
     }
   ],
-  "updated_at": "2026-12-18T17:41:21Z"
+  "updated_at": "2026-12-21T05:29:05Z"
 }
