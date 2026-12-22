@@ -10,6 +10,12 @@
       "ok": true,
       "items": [
         {
+          "title": "Guidance: Biometric information: caseworker guidance",
+          "summary": "Immigration staff guidance on managing an applicant's biometric information.",
+          "url": "https://www.gov.uk/government/publications/biometric-information",
+          "published_at": "2026-12-22T16:56:12Z"
+        },
+        {
           "title": "Guidance: Register of licensed sponsors: workers",
           "summary": "List of organisations licensed to sponsor workers on the Worker and Temporary Worker immigration routes.",
           "url": "https://www.gov.uk/government/publications/register-of-licensed-sponsors-workers",
@@ -80,12 +86,6 @@
           "summary": "Guidance for how certain people born before 1983, who didn't acquire British nationality at birth because their mother could not pass on status, can apply to correct that.",
           "url": "https://www.gov.uk/government/publications/registration-as-british-if-your-mother-had-connection-to-a-british-overseas-territory",
           "published_at": "2026-12-17T10:05:08Z"
-        },
-        {
-          "title": "Guidance: Form S: guidance",
-          "summary": "Guidance to register for British citizenship if you are a stateless person.",
-          "url": "https://www.gov.uk/government/publications/form-s-guidance",
-          "published_at": "2026-12-17T10:04:19Z"
         }
       ]
     },
@@ -236,5 +236,5 @@
       ]
     }
   ],
-  "updated_at": "2026-12-22T13:54:20Z"
+  "updated_at": "2026-12-22T22:59:42Z"
 }
