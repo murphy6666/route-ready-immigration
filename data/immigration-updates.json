@@ -10,6 +10,12 @@
       "ok": true,
       "items": [
         {
+          "title": "Guidance: Syria: country policy and information notes",
+          "summary": "Guidance used by UK Visas and Immigration to make decisions in asylum and human rights applications.",
+          "url": "https://www.gov.uk/government/publications/syria-country-policy-and-information-notes",
+          "published_at": "2026-12-23T16:49:39Z"
+        },
+        {
           "title": "Guidance: Register of licensed sponsors: workers",
           "summary": "List of organisations licensed to sponsor workers on the Worker and Temporary Worker immigration routes.",
           "url": "https://www.gov.uk/government/publications/register-of-licensed-sponsors-workers",
@@ -70,22 +76,10 @@
           "published_at": "2026-12-17T12:24:58Z"
         },
         {
-          "title": "Guidance: Syria: country policy and information notes",
-          "summary": "Guidance used by UK Visas and Immigration to make decisions in asylum and human rights applications.",
-          "url": "https://www.gov.uk/government/publications/syria-country-policy-and-information-notes",
-          "published_at": "2026-12-17T12:00:54Z"
-        },
-        {
           "title": "Guidance: Nationality forms guide",
           "summary": "Guide for nationality application forms if you live in the Channel Islands, Isle of Man, a British Overseas Territory, or if you live elsewhere and want to apply by post.",
           "url": "https://www.gov.uk/government/publications/nationality-forms-guide",
           "published_at": "2026-12-17T10:12:28Z"
-        },
-        {
-          "title": "Guidance: Registration as British if your mother had connection to a British Overseas Territory",
-          "summary": "Guidance for how certain people born before 1983, who didn't acquire British nationality at birth because their mother could not pass on status, can apply to correct that.",
-          "url": "https://www.gov.uk/government/publications/registration-as-british-if-your-mother-had-connection-to-a-british-overseas-territory",
-          "published_at": "2026-12-17T10:05:08Z"
         }
       ]
     },
@@ -236,5 +230,5 @@
       ]
     }
   ],
-  "updated_at": "2026-12-23T13:39:35Z"
+  "updated_at": "2026-12-23T22:52:27Z"
 }
