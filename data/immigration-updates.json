@@ -10,22 +10,22 @@
       "ok": true,
       "items": [
         {
-          "title": "Guidance: Biometric information: caseworker guidance",
-          "summary": "Immigration staff guidance on managing an applicant's biometric information.",
-          "url": "https://www.gov.uk/government/publications/biometric-information",
-          "published_at": "2026-12-22T16:56:12Z"
-        },
-        {
           "title": "Guidance: Register of licensed sponsors: workers",
           "summary": "List of organisations licensed to sponsor workers on the Worker and Temporary Worker immigration routes.",
           "url": "https://www.gov.uk/government/publications/register-of-licensed-sponsors-workers",
-          "published_at": "2026-12-22T11:39:17Z"
+          "published_at": "2026-12-23T09:09:44Z"
         },
         {
           "title": "Guidance: Register of licensed sponsors: students",
           "summary": "List of institutions licensed to sponsor migrant students under the Student and Child Student routes.",
           "url": "https://www.gov.uk/government/publications/register-of-licensed-sponsors-students",
-          "published_at": "2026-12-22T11:38:34Z"
+          "published_at": "2026-12-23T09:07:40Z"
+        },
+        {
+          "title": "Guidance: Biometric information: caseworker guidance",
+          "summary": "Immigration staff guidance on managing an applicant's biometric information.",
+          "url": "https://www.gov.uk/government/publications/biometric-information",
+          "published_at": "2026-12-22T16:56:12Z"
         },
         {
           "title": "Prove your English language abilities with a secure English language test (SELT)",
@@ -98,6 +98,12 @@
       "ok": true,
       "items": [
         {
+          "title": "Border Force seizes rare ancient demon head at Heathrow",
+          "summary": "Border Force has seized an ancient stone head of Pazuzu, king of the wind demons, in ongoing efforts to tackle illegal trade and secure the UK border.",
+          "url": "https://www.gov.uk/government/news/border-force-seizes-rare-ancient-demon-head-at-heathrow",
+          "published_at": "2026-12-23T11:10:07Z"
+        },
+        {
           "title": "Transparency data: Live facial recognition deployment records",
           "summary": "Results of recent live facial recognition (LFR) deployment completed by Immigration Enforcement.",
           "url": "https://www.gov.uk/government/publications/live-facial-recognition-deployment-records",
@@ -126,12 +132,6 @@
           "summary": "Hundreds of endangered animals, plants and illegal wildlife products in the UK seized in a month-long global crackdown.",
           "url": "https://www.gov.uk/government/news/border-force-seizes-endangered-species-in-wildlife-crime-crackdown",
           "published_at": "2026-12-18T13:02:00Z"
-        },
-        {
-          "title": "Guidance: EU Settlement Scheme: caseworker guidance",
-          "summary": "Immigration staff guidance on applications under the EU Settlement Scheme.",
-          "url": "https://www.gov.uk/government/publications/eu-settlement-scheme-caseworker-guidance",
-          "published_at": "2026-12-18T10:38:58Z"
         }
       ]
     },
@@ -236,5 +236,5 @@
       ]
     }
   ],
-  "updated_at": "2026-12-22T22:59:42Z"
+  "updated_at": "2026-12-23T13:39:35Z"
 }
