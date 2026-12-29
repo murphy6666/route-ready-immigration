@@ -10,28 +10,28 @@
       "ok": true,
       "items": [
         {
-          "title": "Guidance: Russia: country policy and information notes",
+          "title": "Guidance: Turkey: country policy and information notes",
           "summary": "Guidance used by UK Visas and Immigration to make decisions in asylum and human rights applications.",
-          "url": "https://www.gov.uk/government/publications/russia-country-policy-and-information-notes",
-          "published_at": "2026-12-24T15:20:16Z"
+          "url": "https://www.gov.uk/government/publications/turkey-country-policy-and-information-notes",
+          "published_at": "2026-12-29T11:42:56Z"
         },
         {
           "title": "Guidance: Register of licensed sponsors: workers",
           "summary": "List of organisations licensed to sponsor workers on the Worker and Temporary Worker immigration routes.",
           "url": "https://www.gov.uk/government/publications/register-of-licensed-sponsors-workers",
-          "published_at": "2026-12-24T09:34:17Z"
+          "published_at": "2026-12-29T09:14:16Z"
         },
         {
           "title": "Guidance: Register of licensed sponsors: students",
           "summary": "List of institutions licensed to sponsor migrant students under the Student and Child Student routes.",
           "url": "https://www.gov.uk/government/publications/register-of-licensed-sponsors-students",
-          "published_at": "2026-12-24T09:33:55Z"
+          "published_at": "2026-12-29T09:14:07Z"
         },
         {
-          "title": "Guidance: Turkey: country policy and information notes",
+          "title": "Guidance: Russia: country policy and information notes",
           "summary": "Guidance used by UK Visas and Immigration to make decisions in asylum and human rights applications.",
-          "url": "https://www.gov.uk/government/publications/turkey-country-policy-and-information-notes",
-          "published_at": "2026-12-24T09:05:59Z"
+          "url": "https://www.gov.uk/government/publications/russia-country-policy-and-information-notes",
+          "published_at": "2026-12-24T15:20:16Z"
         },
         {
           "title": "Guidance: Syria: country policy and information notes",
@@ -236,5 +236,5 @@
       ]
     }
   ],
-  "updated_at": "2026-12-24T22:49:08Z"
+  "updated_at": "2026-12-29T14:56:32Z"
 }
