@@ -18,6 +18,11 @@
     .feed-refresh{white-space:nowrap;margin-bottom:2px}.feed-status{font-size:11px;color:#657572;margin:0 0 13px}.feed-empty,.mini-empty{grid-column:1/-1;padding:14px;border:1px dashed #d5dfd8;border-radius:12px;color:#657572;font-size:12px;background:rgba(255,255,255,.7)}.mini-empty{border:0;background:transparent;color:#c4d5cf;padding:4px 0 12px;margin:0}.feed-publisher{font-size:10px;color:#728079;margin-top:10px}.feed-sources{align-items:center;margin-top:16px}.feed-sources span{font-size:10px;color:#718079;font-weight:700}.btn-whatsapp{display:inline-flex;align-items:center;justify-content:center;text-decoration:none;background:#168b62;color:#fff}.btn-whatsapp:hover{background:#11754f;color:#fff}.result-actions{justify-content:flex-end;gap:8px;flex-wrap:wrap}.result-actions #back-two{margin-right:auto}.mini-card .mini-link{margin-top:7px}.live-tag{white-space:nowrap}
     @media(max-width:560px){.feed-refresh{margin-top:12px}.result-actions{align-items:stretch}.result-actions #back-two{margin-right:0}.result-actions>*{text-align:center;flex:1 1 auto}.feed-sources{align-items:flex-start}.feed-sources span{width:100%}}
   </style>
+  <style>
+    .verified-section{border-top:1px solid var(--line);padding-top:44px}.verified-status{font-size:11px;color:#657572;margin:0 0 13px}.verified-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}.verified-card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px;display:flex;flex-direction:column;min-width:0;box-shadow:0 8px 24px rgba(21,50,42,.035)}.verified-card.is-unconfirmed{border-color:#e6c3a9;background:#fffdfb}.v-card-top{display:flex;justify-content:space-between;gap:8px;align-items:center;flex-wrap:wrap}.badge{font-size:9px;font-weight:850;letter-spacing:.08em;text-transform:uppercase;border-radius:99px;padding:5px 9px}.badge-official{background:var(--green2);color:var(--green)}.badge-unconfirmed{background:#fff2e9;color:#8a4420;border:1px solid #ecc7ae}.v-status-detail{font-size:10px;line-height:1.45;color:#8a4420;background:#fff6ef;border-radius:8px;padding:7px 9px;margin:10px 0 0}.v-effective{font-size:12px;color:#233c35;font-weight:800;margin:12px 0 0}.v-effective-detail{font-size:10px;color:#6a7872;margin:4px 0 0}.v-region-note{font-size:10px;color:#6a7872;margin:7px 0 0}.verified-card h3{font-size:16px;line-height:1.3;letter-spacing:-.02em;margin:8px 0 0}.v-summary{font-size:12px;color:#4c5b56;margin:8px 0 0}.v-points{margin:7px 0 0;padding-left:18px;font-size:12px;color:#4c5b56}.v-points li{margin:0 0 5px}.v-note{font-size:12px;color:#4c5b56;margin:9px 0 0}.v-action{margin:12px 0 0;padding:10px 12px;background:#eef4ef;border-radius:10px;font-size:11px;line-height:1.5;color:#31433f}.v-action strong{display:block;font-size:9px;letter-spacing:.1em;text-transform:uppercase;color:var(--green);margin-bottom:2px}.v-verify{font-size:10px;line-height:1.45;color:#6a7872;margin:11px 0 0}.v-sources-label{font-size:9px;font-weight:850;letter-spacing:.1em;text-transform:uppercase;color:#657572;margin:13px 0 0}.v-sources{list-style:none;margin:5px 0 0;padding:0;display:flex;flex-direction:column;gap:4px}.v-sources a{font-size:11px;font-weight:750;text-decoration:none;overflow-wrap:anywhere}.v-sources a:hover{text-decoration:underline}.v-checked{font-size:10px;color:#82908a;margin:12px 0 0}
+    @media(max-width:850px){.verified-grid{grid-template-columns:1fr}}
+    @media(max-width:560px){.verified-section{padding-top:36px}.verified-card{padding:16px}}
+  </style>
 </head>
 <body>
   <header class="shell topbar">
@@ -92,7 +97,17 @@
         <a href="https://www.gov.uk/government/organisations/home-office.atom" target="_blank" rel="noopener noreferrer">UK Home Office ↗</a>
         <a href="https://www.canada.ca/en/immigration-refugees-citizenship/news/rss.html" target="_blank" rel="noopener noreferrer">Canada IRCC RSS ↗</a>
       </div>
-      <p class="notice">Coverage currently includes UK and Canadian government publications. The feed snapshot refreshes automatically every six hours when new items are available. It is not a country-by-country visa checker; confirm current rules with the relevant authority and airline before travel.</p>
+      <p class="notice">Coverage currently includes UK and Canadian government publications in the live feed above, plus the hand-checked rule changes below. Those draw on UK government publications and, for the Central African entries marked unconfirmed, secondary reporting. The feed snapshot refreshes automatically every six hours when new items are available; the hand-checked entries do not refresh automatically. This is not a country-by-country visa checker; confirm current rules with the relevant authority and airline before travel.</p>
+    </section>
+
+    <section class="updates-section verified-section" id="verified" aria-labelledby="verified-title">
+      <div class="section-kicker">Hand-checked · not part of the automated feed</div>
+      <div class="section-head">
+        <div><h2 id="verified-title">Verified rule changes to check</h2><p>Rule changes checked by hand, kept separate from the automated feed. Entries marked Official come from government publications. Entries marked Unconfirmed rely on secondary reporting and are pending an official gazette or portal.</p></div>
+      </div>
+      <div class="verified-status" id="verified-status" role="status" aria-live="polite">Loading verified rule changes…</div>
+      <div class="verified-grid" id="verified-grid" aria-live="polite"><p class="feed-empty">Connecting to verified rule changes…</p></div>
+      <p class="notice" id="verified-checked">These entries are updated by hand, not by the six-hour feed refresh. Confirm current rules with the relevant authority and airline before travel.</p>
     </section>
   </main>
   <footer class="shell footer"><div>RouteReady · Nigeria-to-anywhere travel planning</div><span>Informational checklist only. Airlines and border authorities make the final operational decisions.</span></footer>
@@ -191,6 +206,102 @@
   }
   byId('refresh-feeds').addEventListener('click',refreshFeedSnapshot);
   refreshFeedSnapshot();
+
+  const VERIFIED_DOMAINS=['gov.uk','interieur.gouv.cg','visasnews.com','adiac-congo.com','presidence.td','meridian-media.online','frontlineafrica.tv'];
+  function approvedNoticeUrl(value){
+    try{
+      const url=new URL(value);
+      const host=url.hostname.toLowerCase();
+      if(url.protocol!=='https:')return '';
+      if(!VERIFIED_DOMAINS.some(domain=>host===domain||host.endsWith('.'+domain)))return '';
+      return url.href;
+    }catch(_){return ''}
+  }
+  function formatNoticeDate(value){
+    if(!value)return '';
+    const date=new Date(String(value).length===10?`${value}T00:00:00Z`:value);
+    if(Number.isNaN(date.getTime()))return '';
+    return new Intl.DateTimeFormat('en-GB',{day:'numeric',month:'short',year:'numeric',timeZone:'UTC'}).format(date);
+  }
+  function verifiedStatusLabel(status){
+    return status==='official'?'Official':'Unconfirmed — secondary sources';
+  }
+  function renderNoticeCard(notice){
+    const isOfficial=notice.status==='official';
+    const card=document.createElement('article');card.className='verified-card'+(isOfficial?'':' is-unconfirmed');
+    const top=document.createElement('div');top.className='v-card-top';
+    const region=document.createElement('span');region.className='region';region.textContent=notice.region||'Rule change';
+    const badge=document.createElement('span');badge.className='badge '+(isOfficial?'badge-official':'badge-unconfirmed');badge.textContent=verifiedStatusLabel(notice.status);
+    top.append(region,badge);card.append(top);
+    if(notice.status_detail){const detail=document.createElement('p');detail.className='v-status-detail';detail.textContent=notice.status_detail;card.append(detail)}
+    const effective=formatNoticeDate(notice.effective);
+    if(effective){const line=document.createElement('p');line.className='v-effective';line.textContent=`Effective ${effective}`;card.append(line)}
+    if(notice.effective_detail){const detail=document.createElement('p');detail.className='v-effective-detail';detail.textContent=notice.effective_detail;card.append(detail)}
+    if(notice.region_note){const note=document.createElement('p');note.className='v-region-note';note.textContent=notice.region_note;card.append(note)}
+    const title=document.createElement('h3');title.textContent=notice.title||'Untitled update';card.append(title);
+    if(notice.summary){const summary=document.createElement('p');summary.className='v-summary';summary.textContent=notice.summary;card.append(summary)}
+    if(Array.isArray(notice.points)&&notice.points.length){
+      const list=document.createElement('ul');list.className='v-points';
+      notice.points.forEach(point=>{const item=document.createElement('li');item.textContent=point;list.append(item)});
+      card.append(list);
+    }
+    if(notice.note){const note=document.createElement('p');note.className='v-note';note.textContent=notice.note;card.append(note)}
+    if(notice.action){
+      const action=document.createElement('p');action.className='v-action';
+      const label=document.createElement('strong');label.textContent='Action';
+      action.append(label,document.createTextNode(notice.action));card.append(action);
+    }
+    if(notice.verification){const verify=document.createElement('p');verify.className='v-verify';verify.textContent=`Verification: ${notice.verification}`;card.append(verify)}
+    if(notice.background){const bg=document.createElement('p');bg.className='v-verify';bg.textContent=notice.background;card.append(bg)}
+    const links=(Array.isArray(notice.sources)?notice.sources:[]).map(source=>({label:source&&source.label?source.label:'Source',url:approvedNoticeUrl(source&&source.url?source.url:'')})).filter(source=>source.url);
+    if(links.length){
+      const label=document.createElement('p');label.className='v-sources-label';label.textContent='Sources';
+      const list=document.createElement('ul');list.className='v-sources';
+      links.forEach(source=>{
+        const item=document.createElement('li');const link=document.createElement('a');
+        link.href=source.url;link.target='_blank';link.rel='noopener noreferrer';link.textContent=`${source.label} ↗`;
+        item.append(link);list.append(item);
+      });
+      card.append(label,list);
+    }
+    const checked=formatNoticeDate(notice.checked);
+    if(checked){const line=document.createElement('p');line.className='v-checked';line.textContent=`Checked ${checked}`;card.append(line)}
+    return card;
+  }
+  function renderVerifiedNotices(data){
+    const notices=Array.isArray(data.notices)?data.notices.filter(notice=>notice&&notice.title):[];
+    const grid=byId('verified-grid');grid.replaceChildren();
+    notices.forEach(notice=>grid.append(renderNoticeCard(notice)));
+    const official=notices.filter(notice=>notice.status==='official').length;
+    const unconfirmed=notices.length-official;
+    const checked=formatNoticeDate(data.checked);
+    const summary=`${notices.length} hand-checked ${notices.length===1?'entry':'entries'} · ${official} official · ${unconfirmed} unconfirmed`;
+    byId('verified-status').textContent=checked?`${summary}. Last checked ${checked}.`:`${summary}.`;
+  }
+  async function loadVerifiedNotices(){
+    const relativeUrl=new URL('data/verified-notices.json',document.baseURI).href;
+    const urls=[relativeUrl,'https://raw.githubusercontent.com/murphy6666/route-ready-immigration/main/data/verified-notices.json'];
+    let lastError='';
+    try{
+      for(const base of urls){
+        try{
+          const url=new URL(base);url.searchParams.set('_',String(Date.now()));
+          const response=await fetch(url.href,{cache:'no-store',headers:{Accept:'application/json'}});
+          if(!response.ok)throw new Error(`HTTP ${response.status}`);
+          const data=await response.json();
+          if(!data||!Array.isArray(data.notices)||!data.notices.length)throw new Error('Verified notices format is invalid');
+          renderVerifiedNotices(data);return;
+        }catch(error){lastError=error.message||'verified notices could not be loaded'}
+      }
+      byId('verified-status').textContent='Verified rule changes could not be loaded.';
+      const fallback=document.createElement('p');fallback.className='feed-empty';fallback.textContent='The hand-checked rule changes are unavailable right now. The live feed above is separate and still works; reload the page to try again.';
+      byId('verified-grid').replaceChildren(fallback);
+      console.warn('RouteReady verified notices load failed:',lastError);
+    }catch(error){
+      console.warn('RouteReady verified notices could not be displayed:',error);
+    }
+  }
+  loadVerifiedNotices();
 
   byId('make-checklist').addEventListener('click',()=>{
     const val=id=>byId(id).value.trim();

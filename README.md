@@ -10,6 +10,7 @@
 - Adds an optional ECOWAS mobility check for routes where it is relevant.
 - Shares a completed route checklist through WhatsApp.
 - Displays official immigration publications from connected feeds.
+- Shows hand-checked rule changes in a separate **Verified rule changes to check** section, with each entry labelled **Official** or **Unconfirmed — secondary sources**.
 - Adapts to mobile and desktop screens.
 
 ## Run locally
@@ -40,7 +41,8 @@ You can also open `index.html` directly in a browser. For feed data, the page fi
 .
 ├── index.html    # Standalone app, styles, checklist builder and feed display
 ├── data/
-│   └── immigration-updates.json  # Cached posts from official feeds
+│   ├── immigration-updates.json  # Cached posts from official feeds (refreshed automatically)
+│   └── verified-notices.json     # Hand-curated rule changes (not overwritten by the feed refresh)
 └── .github/
     ├── scripts/refresh-immigration-updates.py
     └── workflows/refresh-immigration-updates.yml
@@ -51,6 +53,8 @@ You can also open `index.html` directly in a browser. For feed data, the page fi
 The update panel reads `data/immigration-updates.json`. A GitHub Actions workflow fetches official Atom/RSS feeds from UK Visas and Immigration, the UK Home Office, and Immigration, Refugees and Citizenship Canada every six hours. It commits the snapshot only when feed items or source availability change; you can also run it manually from the repository’s **Actions** tab.
 
 The page loads the snapshot from the public GitHub raw URL first so new snapshots appear even when a static-site copy is cached; it falls back to the site’s `data/` folder. Keep the JSON file available alongside `index.html` when hosting the app. Ongoing automatic refresh depends on GitHub Actions being enabled and allowed to write to the repository’s default branch.
+
+The **Verified rule changes to check** section reads `data/verified-notices.json` instead. That file is hand-curated and is not touched by the refresh script or workflow, so manual entries survive the six-hour feed refresh. Each entry records its region, effective date, checked date, status (`official` or `unconfirmed`), summary, action and source links. Entries marked **Official** come from government publications; entries marked **Unconfirmed — secondary sources** rely on secondary reporting and are shown with a visible unconfirmed label until an official gazette or portal is read. The page loads this file from the site’s `data/` folder first, then falls back to the GitHub raw URL. To add or change an entry, edit `data/verified-notices.json` by hand and update the checked date.
 
 These are official publication feeds, not a comprehensive country-by-country database of visa or transit requirements. The checklist remains a set of prompts; it does not determine visa eligibility or look up rules for a specific passport and route. Confirm current requirements with the relevant government authority and operating airline.
 

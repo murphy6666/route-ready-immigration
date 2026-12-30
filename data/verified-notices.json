@@ -1,0 +1,181 @@
+{
+  "title": "Verified rule changes to check",
+  "checked": "2026-12-30",
+  "description": "Hand-checked rule changes, kept separate from the automated official-feed snapshot. Entries marked official come from government publications; entries marked unconfirmed rely on secondary reporting pending an official gazette or portal.",
+  "notices": [
+    {
+      "id": "uk-graduate-visa-18-months-2027",
+      "region": "United Kingdom",
+      "region_note": "",
+      "title": "Graduate visa: 18 months for applications from 1 January 2027",
+      "effective": "2027-01-01",
+      "effective_detail": "",
+      "checked": "2026-12-30",
+      "status": "official",
+      "status_detail": "",
+      "verification": "Official — GOV.UK Graduate visa page and Immigration Rules Appendix Graduate GR 8.1, checked 30 December 2026.",
+      "summary": "A Graduate visa lasts 18 months if you apply on or after 1 January 2027, down from 2 years. PhD or doctoral graduates still get 3 years. Applying on or before 31 December 2026 keeps the 2-year length.",
+      "points": [],
+      "note": "",
+      "action": "If you are on a Student visa and eligible, apply before your Student visa expires; to keep the 2-year length, apply by 31 December 2026.",
+      "background": "Background: Statement of Changes HC 1333 (14 October 2025) and its explanatory memorandum.",
+      "sources": [
+        {
+          "label": "GOV.UK — Graduate visa",
+          "url": "https://www.gov.uk/graduate-visa"
+        },
+        {
+          "label": "Immigration Rules Appendix Graduate",
+          "url": "https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-graduate"
+        }
+      ]
+    },
+    {
+      "id": "uk-temporary-shortage-list-2027",
+      "region": "United Kingdom",
+      "region_note": "",
+      "title": "Immigration Salary List closes and the Temporary Shortage List applies to certificates of sponsorship issued from 1 January 2027",
+      "effective": "2027-01-01",
+      "effective_detail": "For applications supported by a certificate of sponsorship issued on or after 1 January 2027; every Temporary Shortage List entry has a removal date of 31 July 2028.",
+      "checked": "2026-12-30",
+      "status": "official",
+      "status_detail": "",
+      "verification": "Official — Statement of Changes HC 791 (10 December 2026), implementation section and explanatory memorandum, checked 30 December 2026.",
+      "summary": "The Immigration Salary List is removed and replaced by a new Appendix Temporary Shortage List. It gives Skilled Worker access for occupations below RQF level 6 where the Migration Advisory Committee advised it is justified. Applications using a certificate of sponsorship issued before 1 January 2027 are decided under the rules in force on 31 December 2026. The GOV.UK impact assessment says 20 of the 52 occupations on the interim list retain access and 32 lose access.",
+      "points": [],
+      "note": "",
+      "action": "Check the job's SOC 2020 occupation code against Appendix Temporary Shortage List before accepting a certificate of sponsorship. Care worker and senior care worker transitional arrangements continue.",
+      "background": "",
+      "sources": [
+        {
+          "label": "Statement of Changes HC 791 (10 December 2026)",
+          "url": "https://www.gov.uk/government/publications/statement-of-changes-to-the-immigration-rules-hc-791-10-december-2026"
+        },
+        {
+          "label": "Explanatory memorandum to HC 791",
+          "url": "https://www.gov.uk/government/publications/statement-of-changes-to-the-immigration-rules-hc-791-10-december-2026/explanatory-memorandum-to-the-statement-of-changes-in-immigration-rules-hc-791-10-december-2026-accessible"
+        },
+        {
+          "label": "Impact assessment: revision of the Temporary Shortage List for work routes eligibility",
+          "url": "https://www.gov.uk/government/publications/statement-of-changes-to-the-immigration-rules-hc-791-10-december-2026/impact-assessment-revision-of-the-temporary-shortage-list-for-work-routes-eligibility-accessible"
+        }
+      ]
+    },
+    {
+      "id": "uk-skilled-worker-settlement-10-years-2027",
+      "region": "United Kingdom",
+      "region_note": "",
+      "title": "Skilled Worker settlement: 10 years standard from 27 January 2027",
+      "effective": "2027-01-27",
+      "effective_detail": "Applications made before that date are decided under the rules in force on 26 January 2027.",
+      "checked": "2026-12-30",
+      "status": "official",
+      "status_detail": "",
+      "verification": "Official — Statement of Changes HC 791, rules SW 19.2, SW 21.1 and SW 23A.3 and explanatory memorandum, checked 30 December 2026.",
+      "summary": "The standard Skilled Worker settlement qualifying period rises from 5 to 10 years. A 5-year path remains for:",
+      "points": [
+        "Skilled Workers paid at least £50,271 a year and at least the going rate;",
+        "eligible public service occupations at RQF level 6 or above (Table 3 of Appendix Skilled Occupations);",
+        "care workers, senior care workers and specified health and education public sector workers below RQF level 6 who applied to enter or switch into the route before the May 2025 Immigration White Paper. Care workers using this transition need earnings of at least £25,000 in the 12 months before applying."
+      ],
+      "note": "One-off rule: those using the salary or transitional 5-year path must apply within 28 days of completing the 5-year qualifying period, or before their current permission expires if it runs past the 5-year point on 27 January 2027. If that application is refused, they cannot apply again; transitional workers would need a further 5-year period. The one-off limit does not apply to eligible RQF level 6 and above public service occupations.",
+      "action": "",
+      "background": "",
+      "sources": [
+        {
+          "label": "Statement of Changes HC 791 (10 December 2026)",
+          "url": "https://www.gov.uk/government/publications/statement-of-changes-to-the-immigration-rules-hc-791-10-december-2026/statement-of-changes-to-the-immigration-rules-hc-791-10-december-2026-accessible"
+        },
+        {
+          "label": "Explanatory memorandum to HC 791",
+          "url": "https://www.gov.uk/government/publications/statement-of-changes-to-the-immigration-rules-hc-791-10-december-2026/explanatory-memorandum-to-the-statement-of-changes-in-immigration-rules-hc-791-10-december-2026-accessible"
+        }
+      ]
+    },
+    {
+      "id": "uk-transit-without-visa-rules-2027",
+      "region": "United Kingdom",
+      "region_note": "",
+      "title": "Transit Without Visa returns to the Immigration Rules from 4 January 2027",
+      "effective": "2027-01-04",
+      "effective_detail": "",
+      "checked": "2026-12-30",
+      "status": "official",
+      "status_detail": "",
+      "verification": "Official — Statement of Changes HC 791, rule APP TWOV1 and implementation section, checked 30 December 2026.",
+      "summary": "The Transit Without Visa scheme is reinstated in the Immigration Rules as Appendix Visitor: Transit Without Visa Scheme. It had been removed in March 2026 and has operated as a concession since. It lets visa nationals transit the UK landside by air without a visa if they meet the conditions, including a confirmed onward flight departing before 23:59 the day after arrival and travel to or from, or a valid visa for, Australia, Canada, New Zealand or the USA. Also from 4 January 2027, Appendix FM lets decision-makers consider all relevant evidence on whether the employment or income used for the family financial requirement is genuine.",
+      "points": [],
+      "note": "",
+      "action": "",
+      "background": "",
+      "sources": [
+        {
+          "label": "Statement of Changes HC 791 (10 December 2026)",
+          "url": "https://www.gov.uk/government/publications/statement-of-changes-to-the-immigration-rules-hc-791-10-december-2026/statement-of-changes-to-the-immigration-rules-hc-791-10-december-2026-accessible"
+        }
+      ]
+    },
+    {
+      "id": "congo-brazzaville-visa-free-eta-2027",
+      "region": "Congo-Brazzaville",
+      "region_note": "Republic of the Congo (Brazzaville). Central Africa, not ECOWAS.",
+      "title": "Visa-free entry for African nationals from 1 January 2027, with an ETA",
+      "effective": "2027-01-01",
+      "effective_detail": "",
+      "checked": "2026-12-30",
+      "status": "unconfirmed",
+      "status_detail": "Unconfirmed — the law text is based on secondary reporting. The official ETA portal was read, but the visa-free law itself was not.",
+      "verification": "Partial. The official ETA portal was checked on 30 December 2026. The visa-free law (Law No. 23-2026 of 26 December 2026) and the 28 December draft decree are reported by VisasNews citing the government meeting report and by Les Dépêches de Brazzaville; the law text itself was not read.",
+      "summary": "Law No. 23-2026 enshrines visa-free entry for African nationals from 1 January 2027. Visa-exempt travellers, including Nigerian passport holders, will still need an electronic travel authorisation (ETA) before boarding. The official ETA portal says: decision within 3 days, validity 24 months, maximum stay 90 days per entry, with the fee and document list to be published. The Council of Ministers approved a draft decree on the e-Visa and ETA systems on 28 December 2026. The ETA launch date, fee and any transitional rules have not been announced. Visa-free entry gives no right to reside or work.",
+      "points": [],
+      "note": "",
+      "action": "Check the official ETA portal and confirm with the Congolese embassy or the airline before booking. Do not assume visa-free means no pre-travel step.",
+      "background": "",
+      "sources": [
+        {
+          "label": "Official ETA portal — interieur.gouv.cg",
+          "url": "https://interieur.gouv.cg/e-services/e-ta"
+        },
+        {
+          "label": "VisasNews report",
+          "url": "https://visasnews.com/en/republic-of-the-congo-confirms-visa-free-travel-for-africans-gives-green-light-to-e-visa-and-eta/"
+        },
+        {
+          "label": "Les Dépêches de Brazzaville report",
+          "url": "https://www.adiac-congo.com/node/172948"
+        }
+      ]
+    },
+    {
+      "id": "chad-visa-free-african-nationals-2027",
+      "region": "Chad",
+      "region_note": "Chad. Central Africa, not ECOWAS.",
+      "title": "Visa-free entry for African nationals from 1 January 2027",
+      "effective": "2027-01-01",
+      "effective_detail": "",
+      "checked": "2026-12-30",
+      "status": "unconfirmed",
+      "status_detail": "Unconfirmed — Decree 2249/2026 details are based on secondary reporting. The presidential announcement is official; the gazette text was not read.",
+      "verification": "Partial. The presidential announcement of 15 July 2026 on presidence.td was checked on 30 December 2026. Decree No. 2249/PR/PM/MSPI/2026 (signed 29 September 2026, September Official Journal) is reported by Meridian Media and Frontline Africa; the gazette text was not read directly.",
+      "summary": "President Mahamat Idriss Déby announced on 15 July 2026 that Chad will remove entry visas for all African nationals from 1 January 2027. Reporting on Decree 2249/2026 says it exempts nationals of African countries recognised by Chad, with a general visa-exempt stay of 30 days extendable to 90 days. It does not create a right to work or settle. Travellers need proof of yellow fever vaccination and a free digital travel declaration before departure on an official platform the decree does not name, with completion on arrival allowed if advance completion was impossible. Separate CEMAC and ECCAS rules apply to citizens of those blocs, not to Nigerian passport holders.",
+      "points": [],
+      "note": "",
+      "action": "Confirm the digital declaration platform, permitted stay and health requirements with the Chadian embassy or the airline before travel.",
+      "background": "",
+      "sources": [
+        {
+          "label": "Presidence.td — presidential announcement, 15 July 2026",
+          "url": "https://presidence.td/discours-douverture-du-forum-africain-de-leau/25565/"
+        },
+        {
+          "label": "Meridian Media report on Decree 2249/2026",
+          "url": "https://meridian-media.online/news/en/chad-decree-2249-2026-african-visa-free-entry-evisa-january-2027"
+        },
+        {
+          "label": "Frontline Africa report on Decree 2249/2026",
+          "url": "https://frontlineafrica.tv/chad-decree-30-day-visa-free-stays-africans/"
+        }
+      ]
+    }
+  ]
+}
