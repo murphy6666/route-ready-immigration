@@ -10,6 +10,18 @@
       "ok": true,
       "items": [
         {
+          "title": "Guidance: Register of licensed sponsors: workers",
+          "summary": "List of organisations licensed to sponsor workers on the Worker and Temporary Worker immigration routes.",
+          "url": "https://www.gov.uk/government/publications/register-of-licensed-sponsors-workers",
+          "published_at": "2026-12-31T09:31:05Z"
+        },
+        {
+          "title": "Guidance: Register of licensed sponsors: students",
+          "summary": "List of institutions licensed to sponsor migrant students under the Student and Child Student routes.",
+          "url": "https://www.gov.uk/government/publications/register-of-licensed-sponsors-students",
+          "published_at": "2026-12-31T09:30:39Z"
+        },
+        {
           "title": "Guidance: Student sponsor guidance",
           "summary": "How to apply for a Student sponsor licence and how to sponsor a student.",
           "url": "https://www.gov.uk/government/publications/student-sponsor-guidance",
@@ -26,18 +38,6 @@
           "summary": "Find out how much money you need to get a Student or Child Student visa, and how to prove you have the money.",
           "url": "https://www.gov.uk/guidance/financial-evidence-for-student-and-child-student-route-applicants",
           "published_at": "2026-12-30T14:05:04Z"
-        },
-        {
-          "title": "Guidance: Register of licensed sponsors: workers",
-          "summary": "List of organisations licensed to sponsor workers on the Worker and Temporary Worker immigration routes.",
-          "url": "https://www.gov.uk/government/publications/register-of-licensed-sponsors-workers",
-          "published_at": "2026-12-30T11:17:00Z"
-        },
-        {
-          "title": "Guidance: Register of licensed sponsors: students",
-          "summary": "List of institutions licensed to sponsor migrant students under the Student and Child Student routes.",
-          "url": "https://www.gov.uk/government/publications/register-of-licensed-sponsors-students",
-          "published_at": "2026-12-30T11:16:19Z"
         },
         {
           "title": "Guidance: Turkey: country policy and information notes",
@@ -110,6 +110,30 @@
       "ok": true,
       "items": [
         {
+          "title": "Immigration Rules",
+          "summary": "A collection of the current Immigration Rules.",
+          "url": "https://www.gov.uk/guidance/immigration-rules",
+          "published_at": "2026-12-31T08:35:24Z"
+        },
+        {
+          "title": "Immigration Rules: Index",
+          "summary": "The rules are divided into different documents. The index page will help you find the part you need.",
+          "url": "https://www.gov.uk/guidance/immigration-rules/immigration-rules-index",
+          "published_at": "2026-12-31T08:35:24Z"
+        },
+        {
+          "title": "Immigration Rules Appendix Child Student",
+          "summary": "Immigration Rules for Child Students",
+          "url": "https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-child-student",
+          "published_at": "2026-12-31T08:29:29Z"
+        },
+        {
+          "title": "Immigration Rules: Appendix Student",
+          "summary": "Student route",
+          "url": "https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-student",
+          "published_at": "2026-12-31T08:13:47Z"
+        },
+        {
           "title": "Border Force seizes rare ancient demon head at Heathrow",
           "summary": "Border Force has seized an ancient stone head of Pazuzu, king of the wind demons, in ongoing efforts to tackle illegal trade and secure the UK border.",
           "url": "https://www.gov.uk/government/news/border-force-seizes-rare-ancient-demon-head-at-heathrow",
@@ -126,12 +150,6 @@
           "summary": "Workstreams, resources and case studies developed or endorsed by the Home Office Asylum Health Team.",
           "url": "https://www.gov.uk/government/publications/asylum-mental-health-workstreams-tools-and-case-studies",
           "published_at": "2026-12-21T12:39:47Z"
-        },
-        {
-          "title": "Fake toys, no joy: Border Force warns families before Christmas",
-          "summary": "Over 25,000 fake squishies seized as criminals cash in on this year’s must-have toys.",
-          "url": "https://www.gov.uk/government/news/fake-toys-no-joy-border-force-warns-families-before-christmas",
-          "published_at": "2026-12-21T10:30:02Z"
         }
       ]
     },
@@ -236,5 +254,5 @@
       ]
     }
   ],
-  "updated_at": "2026-12-31T06:10:19Z"
+  "updated_at": "2026-12-31T14:25:44Z"
 }
