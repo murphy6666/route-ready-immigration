@@ -10,6 +10,30 @@
       "ok": true,
       "items": [
         {
+          "title": "Guidance: Zimbabwe: country policy and information notes",
+          "summary": "Guidance used by UK Visas and Immigration to make decisions in asylum and human rights applications.",
+          "url": "https://www.gov.uk/government/publications/zimbabwe-country-policy-and-information-notes",
+          "published_at": "2026-12-31T16:08:15Z"
+        },
+        {
+          "title": "Guidance: Powers and operational procedure: caseworker guidance",
+          "summary": "Immigration staff guidance on administrative and criminal powers for officers dealing with immigration enforcement matters within the UK.",
+          "url": "https://www.gov.uk/government/publications/powers-and-operational-procedure-caseworker-guidance",
+          "published_at": "2026-12-31T16:06:44Z"
+        },
+        {
+          "title": "Guidance: Permitting access to public funds",
+          "summary": "Immigration staff guidance on permitting access to public funds.",
+          "url": "https://www.gov.uk/government/publications/access-to-public-funds-within-family-private-life-and-hong-kong-bno-routes",
+          "published_at": "2026-12-31T15:04:02Z"
+        },
+        {
+          "title": "Guidance: Improvements to administrative review processing times",
+          "summary": "UK Visas and Immigration (UKVI) is working to reduce the time it takes to decide administrative review applications.",
+          "url": "https://www.gov.uk/government/publications/improvements-to-administrative-review-processing-times",
+          "published_at": "2026-12-31T14:58:42Z"
+        },
+        {
           "title": "Guidance: Register of licensed sponsors: workers",
           "summary": "List of organisations licensed to sponsor workers on the Worker and Temporary Worker immigration routes.",
           "url": "https://www.gov.uk/government/publications/register-of-licensed-sponsors-workers",
@@ -74,30 +98,6 @@
           "summary": "Form to register as a British overseas territories citizen after giving up (renouncing) citizenship: form RS2.",
           "url": "https://www.gov.uk/government/publications/application-to-register-as-british-overseas-territories-citizen",
           "published_at": "2026-12-21T00:01:01Z"
-        },
-        {
-          "title": "Form: Register as a British citizen (form RS1)",
-          "summary": "Apply to become a British citizen again after giving up (renouncing) citizenship.",
-          "url": "https://www.gov.uk/government/publications/register-as-a-british-citizen-form-rs1",
-          "published_at": "2026-12-21T00:01:01Z"
-        },
-        {
-          "title": "Guidance: Registering under special circumstances: caseworker guidance",
-          "summary": "Immigration staff guidance on when to grant an application to register as a British citizen under special circumstances.",
-          "url": "https://www.gov.uk/government/publications/registration-as-a-british-citizen-in-special-circumstances",
-          "published_at": "2026-12-18T14:12:28Z"
-        },
-        {
-          "title": "Guidance: Exemptions for visa applications: caseworker guidance",
-          "summary": "Immigration staff guidance on how to handle exemptions for visa applications made outside the UK.",
-          "url": "https://www.gov.uk/government/publications/exempt-exm",
-          "published_at": "2026-12-18T10:48:38Z"
-        },
-        {
-          "title": "Guidance: EU Settlement Scheme: caseworker guidance",
-          "summary": "Immigration staff guidance on applications under the EU Settlement Scheme.",
-          "url": "https://www.gov.uk/government/publications/eu-settlement-scheme-caseworker-guidance",
-          "published_at": "2026-12-18T10:38:58Z"
         }
       ]
     },
@@ -109,6 +109,12 @@
       "source_url": "https://www.gov.uk/government/organisations/home-office",
       "ok": true,
       "items": [
+        {
+          "title": "Policy paper: Response to a report on an inspection of administrative reviews",
+          "summary": "The Home Office response to the Independent Chief Inspector of Borders and Immigration report on an inspection of administrative reviews.",
+          "url": "https://www.gov.uk/government/publications/response-to-a-report-on-an-inspection-of-administrative-reviews",
+          "published_at": "2026-12-31T14:59:23Z"
+        },
         {
           "title": "Immigration Rules",
           "summary": "A collection of the current Immigration Rules.",
@@ -144,12 +150,6 @@
           "summary": "Results of recent live facial recognition (LFR) deployment completed by Immigration Enforcement.",
           "url": "https://www.gov.uk/government/publications/live-facial-recognition-deployment-records",
           "published_at": "2026-12-22T10:04:49Z"
-        },
-        {
-          "title": "Guidance: Asylum mental health: workstreams, tools and case studies",
-          "summary": "Workstreams, resources and case studies developed or endorsed by the Home Office Asylum Health Team.",
-          "url": "https://www.gov.uk/government/publications/asylum-mental-health-workstreams-tools-and-case-studies",
-          "published_at": "2026-12-21T12:39:47Z"
         }
       ]
     },
@@ -254,5 +254,5 @@
       ]
     }
   ],
-  "updated_at": "2026-12-31T14:25:44Z"
+  "updated_at": "2026-12-31T23:30:44Z"
 }
