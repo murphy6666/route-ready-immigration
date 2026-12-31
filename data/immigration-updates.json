@@ -10,6 +10,18 @@
       "ok": true,
       "items": [
         {
+          "title": "Guidance: Student sponsor guidance",
+          "summary": "How to apply for a Student sponsor licence and how to sponsor a student.",
+          "url": "https://www.gov.uk/government/publications/student-sponsor-guidance",
+          "published_at": "2026-12-31T00:01:04Z"
+        },
+        {
+          "title": "Guidance: Student route: caseworker guidance",
+          "summary": "Immigration staff guidance on how to consider applications from people to enter or remain in the UK as students.",
+          "url": "https://www.gov.uk/government/publications/student-route-caseworker-guidance",
+          "published_at": "2026-12-31T00:01:04Z"
+        },
+        {
           "title": "Financial evidence for Student and Child Student visa applicants",
           "summary": "Find out how much money you need to get a Student or Child Student visa, and how to prove you have the money.",
           "url": "https://www.gov.uk/guidance/financial-evidence-for-student-and-child-student-route-applicants",
@@ -86,12 +98,6 @@
           "summary": "Immigration staff guidance on applications under the EU Settlement Scheme.",
           "url": "https://www.gov.uk/government/publications/eu-settlement-scheme-caseworker-guidance",
           "published_at": "2026-12-18T10:38:58Z"
-        },
-        {
-          "title": "Guidance: Immigration status and enforcement action: caseworker guidance",
-          "summary": "Immigration staff guidance on considering immigration status and deciding enforcement action.",
-          "url": "https://www.gov.uk/government/publications/immigration-status-and-enforcement-action-caseworker-guidance",
-          "published_at": "2026-12-17T12:24:58Z"
         }
       ]
     },
@@ -230,5 +236,5 @@
       ]
     }
   ],
-  "updated_at": "2026-12-30T23:34:38Z"
+  "updated_at": "2026-12-31T06:10:19Z"
 }
