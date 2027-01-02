@@ -22,6 +22,13 @@
     .verified-section{border-top:1px solid var(--line);padding-top:44px}.verified-status{font-size:11px;color:#657572;margin:0 0 13px}.verified-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}.verified-card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px;display:flex;flex-direction:column;min-width:0;box-shadow:0 8px 24px rgba(21,50,42,.035)}.verified-card.is-unconfirmed{border-color:#e6c3a9;background:#fffdfb}.v-card-top{display:flex;justify-content:space-between;gap:8px;align-items:center;flex-wrap:wrap}.badge{font-size:9px;font-weight:850;letter-spacing:.08em;text-transform:uppercase;border-radius:99px;padding:5px 9px}.badge-official{background:var(--green2);color:var(--green)}.badge-unconfirmed{background:#fff2e9;color:#8a4420;border:1px solid #ecc7ae}.v-status-detail{font-size:10px;line-height:1.45;color:#8a4420;background:#fff6ef;border-radius:8px;padding:7px 9px;margin:10px 0 0}.v-effective{font-size:12px;color:#233c35;font-weight:800;margin:12px 0 0}.v-effective-detail{font-size:10px;color:#6a7872;margin:4px 0 0}.v-region-note{font-size:10px;color:#6a7872;margin:7px 0 0}.verified-card h3{font-size:16px;line-height:1.3;letter-spacing:-.02em;margin:8px 0 0}.v-summary{font-size:12px;color:#4c5b56;margin:8px 0 0}.v-points{margin:7px 0 0;padding-left:18px;font-size:12px;color:#4c5b56}.v-points li{margin:0 0 5px}.v-note{font-size:12px;color:#4c5b56;margin:9px 0 0}.v-action{margin:12px 0 0;padding:10px 12px;background:#eef4ef;border-radius:10px;font-size:11px;line-height:1.5;color:#31433f}.v-action strong{display:block;font-size:9px;letter-spacing:.1em;text-transform:uppercase;color:var(--green);margin-bottom:2px}.v-verify{font-size:10px;line-height:1.45;color:#6a7872;margin:11px 0 0}.v-sources-label{font-size:9px;font-weight:850;letter-spacing:.1em;text-transform:uppercase;color:#657572;margin:13px 0 0}.v-sources{list-style:none;margin:5px 0 0;padding:0;display:flex;flex-direction:column;gap:4px}.v-sources a{font-size:11px;font-weight:750;text-decoration:none;overflow-wrap:anywhere}.v-sources a:hover{text-decoration:underline}.v-checked{font-size:10px;color:#82908a;margin:12px 0 0}
     @media(max-width:850px){.verified-grid{grid-template-columns:1fr}}
     @media(max-width:560px){.verified-section{padding-top:36px}.verified-card{padding:16px}}
+    .enbic-section .v-action{margin-top:12px}
+    .enbic-section .v-verify{margin-top:10px}
+    .enbic-sources{margin-top:14px;padding:16px 18px;background:#fff;border:1px solid var(--line);border-radius:16px;box-shadow:0 8px 24px rgba(21,50,42,.035)}
+    .enbic-sources .v-sources-label{margin:0 0 6px}
+    .enbic-sources .v-sources{flex-direction:row;flex-wrap:wrap;gap:6px 20px}
+    .enbic-section .v-checked{margin:14px 0 0}
+    @media(max-width:560px){.enbic-sources{padding:14px}.enbic-sources .v-sources{flex-direction:column;gap:5px}}
   </style>
 </head>
 <body>
@@ -82,6 +89,66 @@
         <a class="updates-link" href="#updates">See live feed updates ↓</a>
       </aside>
     </div>
+
+    <section class="updates-section enbic-section" id="enbic" aria-labelledby="enbic-title">
+      <div class="section-kicker">ECOWAS routes · hand-checked 2 January 2027</div>
+      <div class="section-head">
+        <div><h2 id="enbic-title">Getting the ENBIC</h2><p>From 1 January 2027, a valid ECOWAS National Biometric Identity Card (ENBIC) is accepted at official air, land and sea borders across ECOWAS. It is issued by the Nigeria Immigration Service and is separate from your NIN slip or NIMC national ID card. It adds an option for regional travel; your passport still works.</p></div>
+      </div>
+      <div class="verified-grid">
+        <article class="verified-card">
+          <div class="v-card-top"><span class="region">Eligibility</span></div>
+          <h3>Who can apply, and what you need</h3>
+          <ul class="v-points">
+            <li>All Nigerian citizens by birth, descent, adoption, registration or naturalisation, provided they meet the conditions set by law (NIS portal).</li>
+            <li>NIN, birth certificate, certificate of indigeneity and a recent passport photograph. If you already hold an international passport, its data page (if applicable).</li>
+            <li>Applicants under 18 also provide a parental consent letter and ID documents for both parents.</li>
+          </ul>
+        </article>
+        <article class="verified-card">
+          <div class="v-card-top"><span class="region">Apply</span></div>
+          <h3>Fee, enrolment and timeline</h3>
+          <ul class="v-points">
+            <li>Apply at <a href="https://enbic.immigration.gov.ng/" target="_blank" rel="noopener noreferrer">enbic.immigration.gov.ng ↗</a>, pay, then book a biometric enrolment appointment at a designated immigration office. NIS quotes 14 days after successful enrolment to produce the card. You can track the application on the portal.</li>
+            <li>Fee: ₦33,000 for a fresh application, or ₦33,500 including bank charges (NIS Service Level Agreement, April 2026). Change of data: ₦15,000, or ₦17,500 including bank charges.</li>
+          </ul>
+          <p class="v-action"><strong>Check at checkout</strong>The fee could not be re-checked on the portal’s payment page — confirm the amount shown at checkout before paying.</p>
+        </article>
+        <article class="verified-card">
+          <div class="v-card-top"><span class="region">Health</span></div>
+          <h3>Still required: yellow fever certificate</h3>
+          <p class="v-summary">The card does not remove health requirements. ECOWAS leaders asked the Commission and the West African Health Organisation to explore a harmonised relaxation of the yellow fever certificate requirement, with a report at the next Ordinary Session. No change has been adopted. Carry a valid certificate.</p>
+        </article>
+        <article class="verified-card">
+          <div class="v-card-top"><span class="region">Early rollout</span></div>
+          <h3>Carry your passport during the early rollout</h3>
+          <p class="v-summary">Acceptance is agreed, but border posts and airlines are still putting verification arrangements in place. Carry your international passport as well while the rollout settles. It is still needed for travel outside ECOWAS.</p>
+          <p class="v-verify">Advice from secondary reporting, not an official requirement.</p>
+        </article>
+        <article class="verified-card">
+          <div class="v-card-top"><span class="region">Countries</span></div>
+          <h3>Where it works — and where it does not</h3>
+          <ul class="v-points">
+            <li>All 12 ECOWAS member states accept valid cards at official borders. For a Nigerian traveller that means Benin, Cabo Verde, Côte d’Ivoire, The Gambia, Ghana, Guinea, Guinea-Bissau, Liberia, Senegal, Sierra Leone and Togo.</li>
+            <li>Mali, Burkina Faso and Niger left ECOWAS on 29 January 2025 and are not part of this arrangement.</li>
+            <li>Liberia, Côte d’Ivoire, Guinea, Togo and Cabo Verde had not yet begun issuing cards, according to December 2026 reporting. The commitment to accept valid cards applies whether or not the issuing country has started its own rollout.</li>
+          </ul>
+        </article>
+      </div>
+      <div class="enbic-sources">
+        <p class="v-sources-label">Sources</p>
+        <ul class="v-sources">
+          <li><a href="https://www.ecowas.int/wp-content/uploads/2026/12/EN_Final-Communique_-ABUJA_VS.01.14.12.26@00H50.pdf" target="_blank" rel="noopener noreferrer">ECOWAS — Final communiqué, 70th Ordinary Session, 13 December 2026 (PDF) ↗</a></li>
+          <li><a href="https://www.ecowas.int/ecowas-heads-of-immigration-sign-freetown-declaration-to-mandate-enbic-acceptance-by-january-1-2027/" target="_blank" rel="noopener noreferrer">ECOWAS — Freetown Declaration on ENBIC acceptance, November 2026 ↗</a></li>
+          <li><a href="https://enbic.immigration.gov.ng/" target="_blank" rel="noopener noreferrer">NIS — ENBIC application portal ↗</a></li>
+          <li><a href="https://immigration.gov.ng/api/site-assets/86c57415db68db84c6a3.pdf" target="_blank" rel="noopener noreferrer">NIS — Service Level Agreement, April 2026 (PDF) ↗</a></li>
+          <li><a href="https://immigration.gov.ng/api/site-assets/74591e6550bce4cbe365.pdf" target="_blank" rel="noopener noreferrer">NIS — ENBIC rollout press release, 28 November 2025 (PDF) ↗</a></li>
+          <li><a href="https://www.ecowas.int/burkina-faso-mali-and-nigers-withdrawal-from-ecowas-is-now-a-reality/" target="_blank" rel="noopener noreferrer">ECOWAS — Withdrawal of Burkina Faso, Mali and Niger, 29 January 2025 ↗</a></li>
+          <li><a href="https://punchng.com/ecowas-card-what-nigerians-must-do-before-travelling-without-passports/" target="_blank" rel="noopener noreferrer">Punch — ECOWAS card guide, 1 January 2027 (issuing countries and passport precaution; secondary) ↗</a></li>
+        </ul>
+      </div>
+      <p class="v-checked">Checked 2 January 2027. A planning aid — confirm current requirements with NIS, the destination’s immigration authority and your airline before travel.</p>
+    </section>
 
     <section class="updates-section" id="updates" aria-labelledby="updates-title">
       <div class="section-kicker">Official sources · automated feed sync</div>
@@ -313,10 +380,10 @@
       ['Every transit stop',`For ${transit}, check each transit country’s official immigration authority for airside transit, terminal changes, overnight stays and whether you must clear immigration.`],
       ['Connection and baggage',`${baggage}; shortest connection: ${connTime}. Ask each operating airline whether bags are checked through and whether a terminal or immigration change is needed.`],
       [self?'Separate-ticket / self-transfer risk':'Airline document check',self?'Allow for collecting and rechecking bags, check-in cut-offs and entering the transit country. Confirm any transit visa before departure.':'Before travel, ask the operating airline to verify document requirements for every flight segment and transit stop.'],
-      ...(ecowas?[['ECOWAS mobility check','The 2026 Africa Visa Openness Index reports full visa-free reciprocity among ECOWAS member states. Confirm current country membership, entry conditions and permitted stay with the relevant official authority.']]:[])
+      ...(ecowas?[['ECOWAS mobility check','The 2026 Africa Visa Openness Index reports full visa-free reciprocity among ECOWAS member states. From 1 January 2027, a valid ECOWAS National Biometric Identity Card (ENBIC) is accepted at official air, land and sea borders — see “Getting the ENBIC” below. Confirm current country membership, entry conditions and permitted stay with the relevant official authority.']]:[])
     ];
     const airlineLine=airline?` Airline(s) noted: ${airline}.`:'';
-    byId('checklist-output').innerHTML=`<div class="output"><div class="output-head"><h3>Before-you-go checklist</h3><span class="stamp">Prepared ${new Intl.DateTimeFormat('en-GB',{day:'2-digit',month:'short',year:'numeric'}).format(new Date())}<br>For planning only</span></div><div class="trip-chips">${chips.map(x=>`<span class="chip">${escapeHtml(x)}</span>`).join('')}</div>${items.map(([title,detail])=>`<label class="check-item"><input type="checkbox"><span><strong>${escapeHtml(title)}</strong><p>${escapeHtml(detail)}</p></span></label>`).join('')}<div class="official-note"><strong>Important:</strong> This checklist does not determine visa eligibility. Requirements can change and vary by passport, purpose and route. Confirm every point on the relevant official government site before booking and before departure.${escapeHtml(airlineLine)}</div><div class="source-shortcuts"><a href="https://www.afdb.org/en/news-and-events/press-releases/visa-free-travel-africans-reaches-historic-high-99343" target="_blank" rel="noopener">2026 Africa Visa Openness Index ↗</a><a href="https://www.gov.uk/foreign-travel-advice" target="_blank" rel="noopener">UK FCDO country advice ↗</a><a href="https://www.gov.uk/check-uk-visa" target="_blank" rel="noopener">UK visa checker ↗</a></div><p class="notice">A source checklist, not a live database of every country’s entry rules. For other destinations and transit points, use that country’s own immigration or foreign-ministry website.</p></div>`;
+    byId('checklist-output').innerHTML=`<div class="output"><div class="output-head"><h3>Before-you-go checklist</h3><span class="stamp">Prepared ${new Intl.DateTimeFormat('en-GB',{day:'2-digit',month:'short',year:'numeric'}).format(new Date())}<br>For planning only</span></div><div class="trip-chips">${chips.map(x=>`<span class="chip">${escapeHtml(x)}</span>`).join('')}</div>${items.map(([title,detail])=>`<label class="check-item"><input type="checkbox"><span><strong>${escapeHtml(title)}</strong><p>${escapeHtml(detail)}</p></span></label>`).join('')}<div class="official-note"><strong>Important:</strong> This checklist does not determine visa eligibility. Requirements can change and vary by passport, purpose and route. Confirm every point on the relevant official government site before booking and before departure.${escapeHtml(airlineLine)}</div><div class="source-shortcuts"><a href="https://www.afdb.org/en/news-and-events/press-releases/visa-free-travel-africans-reaches-historic-high-99343" target="_blank" rel="noopener">2026 Africa Visa Openness Index ↗</a><a href="https://www.gov.uk/foreign-travel-advice" target="_blank" rel="noopener">UK FCDO country advice ↗</a><a href="https://www.gov.uk/check-uk-visa" target="_blank" rel="noopener">UK visa checker ↗</a><a href="https://enbic.immigration.gov.ng/" target="_blank" rel="noopener noreferrer">NIS ENBIC portal ↗</a></div><p class="notice">A source checklist, not a live database of every country’s entry rules. For other destinations and transit points, use that country’s own immigration or foreign-ministry website.</p></div>`;
     const pageUrl=/^https?:$/.test(window.location.protocol)&&!['localhost','127.0.0.1'].includes(window.location.hostname)?window.location.href.split('#')[0]:'https://github.com/murphy6666/route-ready-immigration';
     const shareText=[
       'RouteReady — before-you-go checklist',
@@ -331,6 +398,7 @@
       `Shortest connection: ${connTime}`,
       ...(airline?[`Airline(s): ${airline}`]:[]),
       ...(ecowas?['ECOWAS route: yes']:[]),
+      ...(ecowas?['ENBIC (ECOWAS card): accepted at official air, land and sea borders from 1 January 2027. Apply at https://enbic.immigration.gov.ng/. Carry your yellow fever certificate and, during the early rollout, your passport.']:[]),
       '',
       'Checks to complete:',
       ...items.map(([title,detail])=>`• ${title}: ${detail}`),
