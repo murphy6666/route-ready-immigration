@@ -30,6 +30,24 @@
     .enbic-section .v-checked{margin:14px 0 0}
     @media(max-width:560px){.enbic-sources{padding:14px}.enbic-sources .v-sources{flex-direction:column;gap:5px}}
   </style>
+  <style>
+    .data-bar{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;background:#fff;border:1px solid var(--line);border-radius:16px;box-shadow:0 8px 24px rgba(21,50,42,.035);padding:13px 16px;margin:0 0 22px}
+    .data-bar-status{display:flex;align-items:flex-start;gap:10px;min-width:0;flex:1 1 250px}
+    .data-dot{width:8px;height:8px;border-radius:99px;background:#6eaf82;margin-top:6px;flex:none}
+    .data-dot.is-busy{background:#d3a24b}
+    .data-dot.is-partial{background:#d3a24b}
+    .data-dot.is-error{background:#c0563f}
+    .data-status-text{margin:0;font-size:11px;line-height:1.45;color:#5c6b66;min-width:0;overflow-wrap:anywhere}
+    .data-status-text strong{display:block;font-size:12px;font-weight:800;letter-spacing:-.01em;color:var(--ink)}
+    .data-bar-actions{display:flex;gap:9px;flex-wrap:wrap;align-items:center}
+    .data-bar-actions .btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;text-decoration:none;white-space:nowrap}
+    .btn[disabled]{opacity:.62;cursor:progress}
+    .refresh-icon{display:inline-block;font-size:14px;line-height:1}
+    .is-loading .refresh-icon{animation:rr-spin 1s linear infinite}
+    @keyframes rr-spin{to{transform:rotate(360deg)}}
+    @media(prefers-reduced-motion:reduce){.is-loading .refresh-icon{animation:none}}
+    @media(max-width:560px){.data-bar{padding:13px}.data-bar-actions{width:100%}.data-bar-actions .btn{flex:1 1 auto;padding-left:12px;padding-right:12px}}
+  </style>
 </head>
 <body>
   <header class="shell topbar">
@@ -44,6 +62,16 @@
         <p>A practical route checklist for Nigerian departures—covering passport nationality, destinations, transit stops, baggage and connections. ECOWAS routes are included from day one.</p>
       </div>
       <div class="hero-badge"><span>●</span> Official-source first</div>
+    </section>
+    <section class="data-bar" aria-label="Refresh data and share RouteReady">
+      <div class="data-bar-status">
+        <span class="data-dot" id="data-dot" aria-hidden="true"></span>
+        <p class="data-status-text" id="data-status" role="status" aria-live="polite"><strong id="data-status-main">Loading RouteReady data…</strong><span id="data-status-detail">Fetching the live feed snapshot, the official updates panel and the hand-checked rule changes.</span></p>
+      </div>
+      <div class="data-bar-actions">
+        <button class="btn btn-secondary refresh-data" id="refresh-data" type="button"><span class="refresh-icon" aria-hidden="true">↻</span><span class="refresh-label">Refresh data</span></button>
+        <a class="btn btn-whatsapp" id="share-page-whatsapp" href="https://wa.me/" target="_blank" rel="noopener noreferrer">Share on WhatsApp</a>
+      </div>
     </section>
     <div class="main-grid">
       <section class="panel checker" aria-labelledby="checker-title">
@@ -154,7 +182,7 @@
       <div class="section-kicker">Official sources · automated feed sync</div>
       <div class="section-head">
         <div><h2 id="updates-title">Live immigration updates</h2><p>Recent publications from the UK Home Office, UK Visas and Immigration, and Canada’s IRCC. Feed posts are official-source notices—not a complete database of entry rules.</p></div>
-        <button class="btn btn-secondary feed-refresh" id="refresh-feeds" type="button">Reload feed snapshot</button>
+        <button class="btn btn-secondary feed-refresh" id="refresh-feeds" type="button"><span class="refresh-icon" aria-hidden="true">↻</span><span class="refresh-label">Refresh data</span></button>
       </div>
       <div class="feed-status" id="feed-status" role="status" aria-live="polite">Loading the latest official-feed snapshot…</div>
       <div class="update-grid" id="live-updates-grid" aria-live="polite"><p class="feed-empty">Connecting to official feeds…</p></div>
@@ -164,7 +192,7 @@
         <a href="https://www.gov.uk/government/organisations/home-office.atom" target="_blank" rel="noopener noreferrer">UK Home Office ↗</a>
         <a href="https://www.canada.ca/en/immigration-refugees-citizenship/news/rss.html" target="_blank" rel="noopener noreferrer">Canada IRCC RSS ↗</a>
       </div>
-      <p class="notice">Coverage currently includes UK and Canadian government publications in the live feed above, plus the hand-checked rule changes below. Those draw on UK government publications and, for the Central African entries marked unconfirmed, secondary reporting. The feed snapshot refreshes automatically every six hours when new items are available; the hand-checked entries do not refresh automatically. This is not a country-by-country visa checker; confirm current rules with the relevant authority and airline before travel.</p>
+      <p class="notice">Coverage currently includes UK and Canadian government publications in the live feed above, plus the hand-checked rule changes below. Those draw on UK government publications and, for the Central African entries marked unconfirmed, secondary reporting. The feed snapshot refreshes automatically every six hours when new items are available; the hand-checked entries are updated by hand, not automatically. “Refresh data” reloads both from the latest published files without reloading the page. This is not a country-by-country visa checker; confirm current rules with the relevant authority and airline before travel.</p>
     </section>
 
     <section class="updates-section verified-section" id="verified" aria-labelledby="verified-title">
@@ -174,7 +202,7 @@
       </div>
       <div class="verified-status" id="verified-status" role="status" aria-live="polite">Loading verified rule changes…</div>
       <div class="verified-grid" id="verified-grid" aria-live="polite"><p class="feed-empty">Connecting to verified rule changes…</p></div>
-      <p class="notice" id="verified-checked">These entries are updated by hand, not by the six-hour feed refresh. Confirm current rules with the relevant authority and airline before travel.</p>
+      <p class="notice" id="verified-checked">These entries are updated by hand, not by the six-hour feed refresh. “Refresh data” reloads the latest hand-checked file. Confirm current rules with the relevant authority and airline before travel.</p>
     </section>
   </main>
   <footer class="shell footer"><div>RouteReady · Nigeria-to-anywhere travel planning</div><span>Informational checklist only. Airlines and border authorities make the final operational decisions.</span></footer>
@@ -247,32 +275,56 @@
       ?`${failed.length} of ${sources.length} official feeds could not be refreshed; previously saved items are retained. Feed snapshot last changed ${lastChanged}.`
       :`Connected to ${sources.map(source=>source.name).join(', ')}. Feed snapshot last changed ${lastChanged}; automatic sync runs every six hours.`;
   }
-  async function refreshFeedSnapshot(){
-    const button=byId('refresh-feeds');button.disabled=true;button.textContent='Loading…';
-    byId('feed-status').textContent='Loading the latest official-feed snapshot…';
-    const relativeUrl=new URL('data/immigration-updates.json',document.baseURI).href;
-    const urls=['https://raw.githubusercontent.com/murphy6666/route-ready-immigration/main/data/immigration-updates.json',relativeUrl];
-    let lastError='';
-    try{
-      for(const base of urls){
-        try{
-          const url=new URL(base);url.searchParams.set('_',String(Date.now()));
-          const response=await fetch(url.href,{cache:'no-store',headers:{Accept:'application/json'}});
-          if(!response.ok)throw new Error(`HTTP ${response.status}`);
-          const data=await response.json();
-          if(!data||!Array.isArray(data.sources))throw new Error('Feed snapshot format is invalid');
-          renderFeedSnapshot(data);return;
-        }catch(error){lastError=error.message||'feed data could not be loaded'}
-      }
-      byId('live-badge').textContent='FEED OFFLINE';
-      byId('feed-status').textContent='The official-feed snapshot could not be loaded. Use the source links below to check the publishers directly.';
-      const grid=byId('live-updates-grid');const empty=document.createElement('p');empty.className='feed-empty';empty.textContent='Live update cards are unavailable right now.';clearAndAdd(grid,empty);
-      const mini=document.createElement('p');mini.className='mini-empty';mini.textContent='Live feed unavailable.';clearAndAdd(byId('mini-feed-items'),mini);
-      console.warn('RouteReady feed snapshot load failed:',lastError);
-    }finally{button.disabled=false;button.textContent='Reload feed snapshot'}
+  const dataState={feedLoaded:false,feedUpdatedAt:'',feedPartial:false,verifiedLoaded:false,verifiedChecked:''};
+  function formatClock(date){return new Intl.DateTimeFormat('en-GB',{hour:'2-digit',minute:'2-digit'}).format(date)}
+  function formatFeedTimestamp(value){
+    const date=new Date(value);
+    return Number.isNaN(date.getTime())?'not recorded':new Intl.DateTimeFormat('en-GB',{day:'numeric',month:'short',year:'numeric',hour:'2-digit',minute:'2-digit',timeZone:'UTC',timeZoneName:'short'}).format(date);
   }
-  byId('refresh-feeds').addEventListener('click',refreshFeedSnapshot);
-  refreshFeedSnapshot();
+  function setDataStatus(main,detail,tone){
+    byId('data-status-main').textContent=main;
+    byId('data-status-detail').textContent=detail;
+    byId('data-dot').className='data-dot'+(tone?' '+tone:'');
+  }
+  async function fetchJsonWithFallback(bases,isValid){
+    let lastError='';
+    for(const base of bases){
+      try{
+        const url=new URL(base);url.searchParams.set('_',String(Date.now()));
+        const response=await fetch(url.href,{cache:'no-store',headers:{Accept:'application/json'}});
+        if(!response.ok)throw new Error(`HTTP ${response.status}`);
+        const data=await response.json();
+        if(!isValid(data))throw new Error('the published file format was not recognised');
+        return {ok:true,data};
+      }catch(error){lastError=(error&&error.message)?error.message:'the file could not be loaded'}
+    }
+    return {ok:false,error:lastError};
+  }
+  async function loadFeedSnapshot(){
+    const relativeUrl=new URL('data/immigration-updates.json',document.baseURI).href;
+    const result=await fetchJsonWithFallback(
+      ['https://raw.githubusercontent.com/murphy6666/route-ready-immigration/main/data/immigration-updates.json',relativeUrl],
+      data=>data&&Array.isArray(data.sources)
+    );
+    if(result.ok){
+      renderFeedSnapshot(result.data);
+      dataState.feedLoaded=true;
+      dataState.feedUpdatedAt=result.data.updated_at||'';
+      dataState.feedPartial=result.data.sources.some(source=>source.ok===false);
+      return {ok:true};
+    }
+    console.warn('RouteReady feed snapshot load failed:',result.error);
+    if(dataState.feedLoaded){
+      byId('live-badge').textContent=dataState.feedPartial?'PARTIAL FEEDS':'OFFICIAL FEEDS';
+      byId('feed-status').textContent='The official-feed snapshot could not be reloaded just now; the copy loaded earlier is still shown. Use the source links below to check the publishers directly.';
+      return {ok:false,error:result.error};
+    }
+    byId('live-badge').textContent='FEED OFFLINE';
+    byId('feed-status').textContent='The official-feed snapshot could not be loaded. Use the source links below to check the publishers directly.';
+    const grid=byId('live-updates-grid');const empty=document.createElement('p');empty.className='feed-empty';empty.textContent='Live update cards are unavailable right now.';clearAndAdd(grid,empty);
+    const mini=document.createElement('p');mini.className='mini-empty';mini.textContent='Live feed unavailable.';clearAndAdd(byId('mini-feed-items'),mini);
+    return {ok:false,error:result.error};
+  }
 
   const VERIFIED_DOMAINS=['gov.uk','interieur.gouv.cg','visasnews.com','adiac-congo.com','presidence.td','meridian-media.online','frontlineafrica.tv'];
   function approvedNoticeUrl(value){
@@ -347,28 +399,81 @@
   }
   async function loadVerifiedNotices(){
     const relativeUrl=new URL('data/verified-notices.json',document.baseURI).href;
-    const urls=[relativeUrl,'https://raw.githubusercontent.com/murphy6666/route-ready-immigration/main/data/verified-notices.json'];
-    let lastError='';
-    try{
-      for(const base of urls){
-        try{
-          const url=new URL(base);url.searchParams.set('_',String(Date.now()));
-          const response=await fetch(url.href,{cache:'no-store',headers:{Accept:'application/json'}});
-          if(!response.ok)throw new Error(`HTTP ${response.status}`);
-          const data=await response.json();
-          if(!data||!Array.isArray(data.notices)||!data.notices.length)throw new Error('Verified notices format is invalid');
-          renderVerifiedNotices(data);return;
-        }catch(error){lastError=error.message||'verified notices could not be loaded'}
+    const result=await fetchJsonWithFallback(
+      [relativeUrl,'https://raw.githubusercontent.com/murphy6666/route-ready-immigration/main/data/verified-notices.json'],
+      data=>data&&Array.isArray(data.notices)&&data.notices.length>0
+    );
+    if(result.ok){
+      try{
+        renderVerifiedNotices(result.data);
+        dataState.verifiedLoaded=true;
+        dataState.verifiedChecked=result.data.checked||'';
+        return {ok:true};
+      }catch(error){
+        console.warn('RouteReady verified notices could not be displayed:',error);
+        return {ok:false,error:'the hand-checked entries could not be displayed'};
       }
-      byId('verified-status').textContent='Verified rule changes could not be loaded.';
-      const fallback=document.createElement('p');fallback.className='feed-empty';fallback.textContent='The hand-checked rule changes are unavailable right now. The live feed above is separate and still works; reload the page to try again.';
-      byId('verified-grid').replaceChildren(fallback);
-      console.warn('RouteReady verified notices load failed:',lastError);
-    }catch(error){
-      console.warn('RouteReady verified notices could not be displayed:',error);
+    }
+    console.warn('RouteReady verified notices load failed:',result.error);
+    if(dataState.verifiedLoaded){
+      byId('verified-status').textContent='The verified rule changes could not be reloaded just now; the copy loaded earlier is still shown.';
+      return {ok:false,error:result.error};
+    }
+    byId('verified-status').textContent='Verified rule changes could not be loaded.';
+    const fallback=document.createElement('p');fallback.className='feed-empty';fallback.textContent='The hand-checked rule changes are unavailable right now. The live feed above is separate and still works; use “Refresh data” to try again.';
+    byId('verified-grid').replaceChildren(fallback);
+    return {ok:false,error:result.error};
+  }
+
+  const refreshButtons=()=>[byId('refresh-data'),byId('refresh-feeds')].filter(Boolean);
+  function setRefreshing(isRefreshing){
+    refreshButtons().forEach(button=>{
+      button.disabled=isRefreshing;
+      button.classList.toggle('is-loading',isRefreshing);
+      const label=button.querySelector('.refresh-label');
+      if(label)label.textContent=isRefreshing?'Refreshing…':'Refresh data';
+    });
+  }
+  let refreshing=false;
+  async function refreshAllData(){
+    if(refreshing)return;
+    refreshing=true;
+    setRefreshing(true);
+    setDataStatus('Refreshing data…','Reloading the live feed snapshot, official updates panel and hand-checked rule changes.','is-busy');
+    byId('feed-status').textContent='Loading the latest official-feed snapshot…';
+    byId('verified-status').textContent='Loading verified rule changes…';
+    byId('live-badge').textContent='Refreshing…';
+    try{
+      // Keep each result independent so a failure in one section cannot mask the other.
+      const safelyLoad=async(loader)=>{try{return await loader()}catch(error){return {ok:false,error:(error&&error.message)||'unknown error'}}};
+      const [feed,verified]=await Promise.all([safelyLoad(loadFeedSnapshot),safelyLoad(loadVerifiedNotices)]);
+      const timeLabel=formatClock(new Date());
+      const details=[];
+      if(feed.ok)details.push(`Feed snapshot last changed ${dataState.feedUpdatedAt?formatFeedTimestamp(dataState.feedUpdatedAt):'not recorded'}`);
+      if(verified.ok)details.push(`Verified rule changes last checked ${formatNoticeDate(dataState.verifiedChecked)||'not recorded'}`);
+      if(feed.ok&&verified.ok&&!dataState.feedPartial){
+        setDataStatus(`Data refreshed at ${timeLabel}`,details.join(' · ')+'.','');
+      }else{
+        const problems=[];
+        if(!feed.ok)problems.push(`Live feed and mini panel could not be reloaded${dataState.feedLoaded?'; the previous copy remains visible':''}`);
+        if(!verified.ok)problems.push(`Verified rule changes could not be reloaded${dataState.verifiedLoaded?'; the previous copy remains visible':''}`);
+        if(feed.ok&&dataState.feedPartial)problems.push('Some official feeds could not be updated by the publisher; saved items may be shown');
+        setDataStatus(`${feed.ok||verified.ok?'Partly refreshed':'Refresh failed'} at ${timeLabel}`,[...problems,...details].join('. ')+'.',feed.ok||verified.ok?'is-partial':'is-error');
+      }
+    }finally{
+      setRefreshing(false);
+      refreshing=false;
     }
   }
-  loadVerifiedNotices();
+  refreshButtons().forEach(button=>button.addEventListener('click',refreshAllData));
+
+  function setupPageShare(){
+    const pageUrl='https://murphy6666.github.io/route-ready-immigration/';
+    const shareText=`RouteReady — check what to sort out before you fly from Nigeria: passport, transit stops, baggage and official immigration updates. ${pageUrl}`;
+    byId('share-page-whatsapp').href=`https://wa.me/?text=${encodeURIComponent(shareText)}`;
+  }
+  setupPageShare();
+  refreshAllData();
 
   byId('make-checklist').addEventListener('click',()=>{
     const val=id=>byId(id).value.trim();
